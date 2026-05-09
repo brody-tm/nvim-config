@@ -5,6 +5,7 @@ return {
     config = function()
       require("mini.pairs").setup()
       require("mini.indentscope").setup()
+      require("mini.files").setup()
     end,
   },
   {
@@ -24,4 +25,7 @@ return {
       })
     end,
   },
+  {
+    "neovim/nvim-lspconfig",
+  }
 }

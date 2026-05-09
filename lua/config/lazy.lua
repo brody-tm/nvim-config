@@ -21,7 +21,7 @@ vim.opt.rtp:prepend(lazypath)
 vim.g.mapleader = " "
 vim.g.maplocalleader = "\\"
 
--- my settings
+-- my opts
 vim.opt.number = true
 vim.opt.relativenumber = true
 
@@ -35,6 +35,14 @@ vim.opt.tabstop = 4
 vim.opt.shiftwidth = 4
 
 vim.opt.clipboard = "unnamedplus"
+
+-- colorscheme
+vim.cmd [[colorscheme vim]]
+
+-- enable language servers
+vim.lsp.enable('gopls')
+vim.lsp.enable('clangd')
+vim.lsp.enable('pylsp')
 
 -- Setup lazy.nvim
 require("lazy").setup({
